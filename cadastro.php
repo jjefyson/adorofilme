@@ -26,3 +26,4 @@ if ($conn->query($sql)) {
     echo "Erro ao cadastrar: " . $conn->error;
 }
 ?>
+

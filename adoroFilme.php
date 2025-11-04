@@ -44,18 +44,28 @@
 </header>
 <main>
  
-        <div class="backgra"></div>
-        <section id="Fimes">
-               <h1>Filmes</h1> 
-               <div class="filme-cards">
-                 <div class="img-fimes"><img src="imagem/download.jpg" alt=""></div>
-                 <p class="Filme-titulo">
- <p class="Filme-titulo">
-  <?php include 'titulo_filme.php'; ?>
-</p>
-                 <pc class="Filme-Data">20/08</p>       
-               </div>
+      <div class="backgra"></div>
+      <section id="Fimes">
+    <h1>Filmes</h1>
 
+    <?php include 'titulo_filme.php'; ?> 
+
+    <div class="filme-cards">
+        <div class="img-fimes">
+            <img src="<?php echo $capa_dinamica; ?>" alt="<?php echo $titulo_dinamico; ?>">
+           
+        </div>
+        
+        <p class="Filme-titulo">
+             <a href="<?php echo $link_dinamico; ?>" target="_blank" style="color: inherit; text-decoration: none;">
+                <?php echo $titulo_dinamico; ?>
+            </a>
+        </p>
+        
+        <p class="Filme-Data">20/08</p>
+    </div>
+
+  
                
                <div class="filme-cards" >
                  <di class="img-fimes"><img src="imagem/images (1).jpg" alt=""></di>

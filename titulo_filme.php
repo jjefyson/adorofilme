@@ -1,24 +1,31 @@
 <?php
-// Conectar ao banco
-$conn = new mysqli("localhost", "root", "", "adoroFilme");
-if ($conn->connect_error) {
-    die("Erro na conexão: " . $conn->connect_error);
-}
 
-// Selecionar o filme que você quer (ex: id = 1)
-$sql = "SELECT titulo, link_filme FROM filmes WHERE id = 1";
+include 'conexao.php'; 
+
+
+$titulo_dinamico = "Filme não encontrado";
+$link_dinamico = "#";
+$capa_dinamica = "link_capa"; 
+
+
+$sql = "SELECT titulo, link_filme, link_capa FROM filmes WHERE id = 1";
 $result = $conn->query($sql);
 
-// Se encontrar o filme
+
 if ($result && $result->num_rows > 0) {
     $filme = $result->fetch_assoc();
-    $titulo = htmlspecialchars($filme['titulo']);
-    $link = htmlspecialchars($filme['link_filme']);
-
-    echo "<a href='$link' target='_blank' style='color: inherit; text-decoration: none;'>$titulo</a>";
-} else {
-    echo "Filme não encontrado";
+    
+    $titulo_dinamico = htmlspecialchars($filme['titulo']);
+    $link_dinamico = htmlspecialchars($filme['link_filme']);
+     $capa_do_banco = $filme['link_capa'];
+   
+    
+    if (!empty($capa_do_banco) && $capa_do_banco !== 'C:\xampp\htdocs\adoroFilme\imagem') {
+        $capa_dinamica = htmlspecialchars($capa_do_banco);
+        
+    } 
+    
 }
 
-$conn->close();
+$conn->close(); 
 ?>

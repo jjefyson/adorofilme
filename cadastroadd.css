@@ -1,0 +1,134 @@
+.body{
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%); 
+width: 300px;
+height: 500px;
+font-family: Arial, sans-serif;
+padding: 50px;
+background-color: rgb(80, 78, 78);
+color: #030303;
+}
+
+.logo {
+ padding: 0px 0px;
+border: 3px solid #ff0000;
+ border-radius: 16px;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ font-size: 46px;
+font-weight: bold;
+color: #ff0000;
+}
+
+
+.contenier{
+     max-width: 400px; 
+ margin: auto;
+ padding: 30px; 
+ border: 1px solid #faf6f6;
+ border-radius: 10px;
+ border: 3px solid #e4dfdf;
+ background-color: rgb(84, 110, 110);
+}
+.h2{
+ text-align: center;
+}
+.contenier label {
+    display: block; 
+    margin-top: 10px; 
+    margin-bottom: 5px; 
+    font-weight: bold; 
+    color: #030303;
+}
+.contenier input[type="text"] {
+    width: 100%; 
+    height: 40px; 
+    margin-bottom: 15px; 
+    padding: 0 10px;
+    box-sizing: border-box; 
+    border-radius: 5px;
+    border: 1px solid #ccc; 
+}
+
+.contenier input[name="id"] {
+    
+     margin-bottom: 25px; }
+
+.botoes-acao {
+    display: flex;
+    justify-content: center; 
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-inserir,
+.btn-atualizar {
+    width: 100%; 
+    max-width: 180px; 
+    padding: 0 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    
+    background-color: #ff0000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+.btn-inserir:hover,
+.btn-atualizar:hover {
+    background-color: darkred; 
+}
+
+.paragrafo{
+ text-align: center; 
+    margin-top: 15px;
+}
+
+.contenier input[type="text"] {
+    width: 100%; 
+    height: 40px; 
+    margin-bottom: 15px; 
+    padding: 0 10px;
+    box-sizing: border-box; 
+    border-radius: 5px;
+}
+
+
+.botoes-acao {
+    display: flex;
+    justify-content: space-between; 
+    gap: 10px;
+    margin-top: 15px;
+}
+
+
+.btn-inserir,
+.btn-atualizar {
+    width: 50%; 
+    height: 45px;
+    padding: 0 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    
+   
+    background-color: #ff0000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+.btn-inserir:hover,
+.btn-atualizar:hover {
+    background-color: darkred; 
+}
+
+.paragrafo{
+ text-align: center; 
+    margin-top: 15px;
+}

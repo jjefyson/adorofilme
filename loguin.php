@@ -18,13 +18,20 @@ if ($result->num_rows === 1) {
 
     $_SESSION['usuario_id'] = $user['id'];
     $_SESSION['email'] = $user['email'];
+    $_SESSION['tipo'] = $user['tipo'];
 
+if ($user ['tipo'] === 'cliente'){
     header('Location: adoroFilme.php');
-    exit;
 } else {
-    echo "Login inválido. <a href='loguin_adoraFilme.html'>Tentar novamente</a>";
+    header('location:cadastroadd.html');
+}
+} else {
+
+echo "Login inválido. <a href='loguin_adoraFilme.html'>Tentar novamente</a>";
+
 }
 
 $stmt->close();
 $conn->close();
 ?>
+
